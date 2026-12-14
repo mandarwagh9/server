@@ -86,7 +86,7 @@ Self-hosted Excalidraw instance for collaborative drawing. Frontend on port 5000
 
 Grafana + Prometheus stack for server and service metrics.
 
-**Login:** admin / admin123  
+**Login:** admin, with the password set in `GRAFANA_PASSWORD` (required; set your own)  
 **Prometheus:** port 9090
 
 **Dashboards included:**
