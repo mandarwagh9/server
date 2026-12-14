@@ -61,8 +61,6 @@ cd skribbl
 node server.js
 ```
 
-Access at https://skribbl.writesomething.fun
-
 ### ZeroClaw
 
 Personal AI assistant powered by Rust. Running on port 42618, exposed via Cloudflare Tunnel.
@@ -80,8 +78,6 @@ zeroclaw status                   # check status
 zeroclaw doctor                   # diagnostics
 ```
 
-Access dashboard at https://claw.writesomething.fun (requires pairing code).
-
 ### Draw
 
 Self-hosted Excalidraw instance for collaborative drawing. Frontend on port 5000, collab server on port 5001.
@@ -90,8 +86,7 @@ Self-hosted Excalidraw instance for collaborative drawing. Frontend on port 5000
 
 Grafana + Prometheus stack for server and service metrics.
 
-**Access:** https://server.writesomething.fun  
-**Login:** admin / admin123  
+**Login:** admin, with the password set in `GRAFANA_PASSWORD` (required; set your own)  
 **Prometheus:** port 9090
 
 **Dashboards included:**
